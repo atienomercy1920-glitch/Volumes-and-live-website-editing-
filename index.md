@@ -73,7 +73,7 @@ Let's wrap up.🏁
 
 List of volumes;
 
-`sudo docker inspect --format='{{range .Mounts}}{{println .Type .Source .Destination}}{{end}}' day3-apache-app`
+`sudo docker volume ls`
 
 Running containers; `sudo docker ps`
 
