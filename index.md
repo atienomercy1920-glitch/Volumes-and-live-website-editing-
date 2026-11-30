@@ -71,9 +71,7 @@ Here, the source is the path to my shared folder 'Day2' and destination shows th
 ## Cleanup!
 Let's wrap up.🏁
 
-List of volumes;
-
-`sudo docker volume ls`
+List of volumes; `sudo docker volume ls`
 
 Running containers; `sudo docker ps`
 
